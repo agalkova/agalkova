@@ -24,7 +24,7 @@ A text-classification benchmark built from 212 manually labeled excerpts from ar
 
 ## Tools
 
-Python, pandas, NumPy, scikit-learn, PyTorch, FastAPI, pytest, and GitHub Actions.
+Python, SQL (PostgreSQL, SQLite), pandas, NumPy, scikit-learn, PyTorch, FastAPI, pytest, and GitHub Actions.
 
 ## Contact
 
